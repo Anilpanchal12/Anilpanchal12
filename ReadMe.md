@@ -67,6 +67,7 @@ I'm continuously improving my technical skills and looking for opportunities to 
 ### Tools & Platforms
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+ <img src="https://skillicons.dev/icons?i=photoshop" />
 </p>
 
 ---
