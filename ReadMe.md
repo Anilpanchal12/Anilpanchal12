@@ -3,7 +3,7 @@
 
 # ANIL PANCHAL
 
-### Aspiring Data Scientist | Data Analyst | Machine Learning Enthusiast
+### Aspiring Data Scientist | Data Analyst | Machine Learning | Full Stack | React Enthusiast
 
 *Turning data into insights, models into applications, and ideas into solutions.*
 
